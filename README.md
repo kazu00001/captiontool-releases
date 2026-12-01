@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kazu00001/captiontool-releases/releases/latest/download/Lightsper-setup.exe">
+  <a href="https://github.com/kazu00001/lightsper/releases/latest/download/Lightsper-setup.exe">
     <img src="assets/download.svg" alt="Descargar para Windows" width="320">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/kazu00001/captiontool-releases/releases/latest"><img alt="Última versión" src="https://img.shields.io/github/v/release/kazu00001/captiontool-releases?style=flat-square&label=versi%C3%B3n&color=f3a63c&labelColor=2b211b"></a>
+  <a href="https://github.com/kazu00001/lightsper/releases/latest"><img alt="Última versión" src="https://img.shields.io/github/v/release/kazu00001/lightsper?style=flat-square&label=versi%C3%B3n&color=f3a63c&labelColor=2b211b"></a>
   <img alt="Windows 10 y 11" src="https://img.shields.io/badge/Windows-10%20%C2%B7%2011-f3a63c?style=flat-square&labelColor=2b211b">
-  <a href="https://github.com/kazu00001/captiontool-releases/releases"><img alt="Descargas" src="https://img.shields.io/github/downloads/kazu00001/captiontool-releases/total?style=flat-square&label=descargas&color=f3a63c&labelColor=2b211b"></a>
+  <a href="https://github.com/kazu00001/lightsper/releases"><img alt="Descargas" src="https://img.shields.io/github/downloads/kazu00001/lightsper/total?style=flat-square&label=descargas&color=f3a63c&labelColor=2b211b"></a>
 </p>
 
 <p align="center">
