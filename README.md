@@ -108,6 +108,12 @@ Lightsper se fija solo si hay una versión nueva y te avisa. **Vos elegís cuán
 - Si usás Groq, a la nube va **únicamente el audio** del dictado.
 - Con el motor local, no sale nada de tu computadora.
 
+## Firma de código
+
+Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).
+
+Las versiones de Windows de Lightsper se firman a través del programa para código abierto de SignPath Foundation. El código fuente está en [kazu00001/lightsper-app](https://github.com/kazu00001/lightsper-app) y su [política de firma](https://github.com/kazu00001/lightsper-app/blob/feat/captiontool-v1/CODE_SIGNING_POLICY.md) explica quién aprueba cada versión.
+
 ## Requisitos
 
 - Windows 10 u 11 de 64 bits.
